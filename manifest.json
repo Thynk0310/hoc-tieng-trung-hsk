@@ -1,0 +1,22 @@
+{
+ "name": "Học tiếng Trung HSK 1–6",
+ "short_name": "HSK 1–6",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fcfdf7",
+ "theme_color": "#54180f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
