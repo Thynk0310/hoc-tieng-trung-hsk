@@ -10,6 +10,6 @@ Không cần cài đặt, không cần tài khoản. Tiến độ nằm trong tr
 - Câu ví dụ từ vựng: [hsk3-vocabulary](https://github.com/itsyujay/hsk3-vocabulary), CC BY 4.0, có bổ sung bản dịch tiếng Việt.
 - Nghĩa: tham khảo [CVDICT](https://github.com/ph0ngp/CVDICT) và CC-CEDICT. Phần nghĩa trong `data/` chia sẻ theo CC BY-SA 4.0.
 - Nét chữ (`data/strokes/`): [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), xem `ARPHICPL.txt`.
-- Tập viết: Hanzi Writer (MIT).
+- Tập viết: Hanzi Writer (MIT). Đọc tệp: pdf.js (Apache 2.0), fflate (MIT), xem `lib/GIAY_PHEP.txt`.
 
 Nghĩa tiếng Việt, âm Hán Việt và bản dịch do AI soạn và soát, vẫn có thể còn lỗi. Trang này không phải tài liệu chính thức của HSK.
